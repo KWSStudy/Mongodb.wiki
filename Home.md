@@ -8,15 +8,15 @@
  - 발표날 빠지면 영구 제명( 천재지변 / 경조사제외 )
  - 자기 발표 부분 [Wiki](https://github.com/KWSStudy/Mongodb/wiki)에 정리
  - 1~3장 까지는 개인적으로 필히 읽어보고 올것
- - wiki 정리시 최상단에 아래 구문 추가 후 한 줄 건너뛴뒤 내용 작성 ex)5/8일 발표, wiki명이 맛보기 예제 일경우
+ - wiki 정리시 최상단에 아래 구문 추가 후 한 줄 건너뛴뒤 내용 작성 ex)11/20일 발표, wiki명이 도큐먼트 지향 데이터 일경우
 
  ```
 +++
-categories = ["KWSStudy","Refactoring"]
-date = "2016-05-08T11:00:00+09:00"
-tags = ["Refactoring","맛보기 예제"]
-title = "맛보기 예제"
-description = "Refactoring - 맛보기 예제"
+categories = ["KWSStudy","Mongodb"]
+date = "2016-11-20T11:00:00+09:00"
+tags = ["Mongodb","도큐먼트 지향 데이터"]
+title = "도큐먼트 지향 데이터"
+description = "Mongodb - 도큐먼트 지향 데이터"
 +++
 
 내용
