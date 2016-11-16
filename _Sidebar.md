@@ -1,6 +1,6 @@
 ####개요		
 - [몽고디비?](https://ko.wikipedia.org/wiki/%EB%AA%BD%EA%B3%A0DB)		
-- [몽고디비 메뉴얼](https://docs.mongodb.com/)		
+- [몽고디비 메뉴얼](https://docs.mongodb.com/manual/)		
 		
 -------------------------------		
 ####진행현황		
