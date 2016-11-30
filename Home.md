@@ -8,19 +8,6 @@
  - 발표날 빠지면 영구 제명( 천재지변 / 경조사제외 )
  - 자기 발표 부분 [Wiki](https://github.com/KWSStudy/Mongodb/wiki)에 정리
  - 1~3장 까지는 개인적으로 필히 읽어보고 올것
- - wiki 정리시 최상단에 아래 구문 추가 후 한 줄 건너뛴뒤 내용 작성 ex)11/20일 발표, wiki명이 도큐먼트 지향 데이터 일경우
-
- ```
-+++
-categories = ["KWSStudy","Mongodb"]
-date = "2016-11-20T11:00:00+09:00"
-tags = ["Mongodb","도큐먼트 지향 데이터"]
-title = "도큐먼트 지향 데이터"
-description = "Mongodb - 도큐먼트 지향 데이터"
-+++
-
-내용
-```
  
 ## 스터디 진행
 ----------------------------------------------------
@@ -34,10 +21,10 @@ description = "Mongodb - 도큐먼트 지향 데이터"
 
 12/04
 - [복제 (노휘겸)](https://github.com/KWSStudy/Mongodb/wiki/복제)
-- [샤딩 (노휘겸)](https://github.com/KWSStudy/Mongodb/wiki/샤딩)
-- [배포와 관리 (노휘겸)](https://github.com/KWSStudy/Mongodb/wiki/배포와 관리)
+- [샤딩(이지훈)](https://github.com/KWSStudy/Mongodb/wiki/샤딩)
 
 12/11
+- [배포와 관리 (미정)](https://github.com/KWSStudy/Mongodb/wiki/배포와 관리)
 - [설계 패턴 (미정)](https://github.com/KWSStudy/Mongodb/wiki/설계 패턴)
 - [GridFS (미정)](https://github.com/KWSStudy/Mongodb/wiki/GridFS)
 
