@@ -1,6 +1,6 @@
 #몽고디비 인 액션 Study
 -----------------------------------------------------
- - 스터디 기간 : 2016/11/20 ~ 12/18
+ - 스터디 기간 : 2016/11/20 ~ 12/11
  - 스터디 장소 : 서울대 입구역 AZ Story
  - 스터디원 : 노휘겸 / 박민규 / 이돈일 / 이지훈 / 신민수
  - 스터디비 : 30,000원
@@ -24,9 +24,6 @@
 - [샤딩(이지훈)](https://github.com/KWSStudy/Mongodb/wiki/샤딩)
 
 12/11
-- [배포와 관리 (미정)](https://github.com/KWSStudy/Mongodb/wiki/배포와 관리)
-- [설계 패턴 (미정)](https://github.com/KWSStudy/Mongodb/wiki/설계 패턴)
-- [GridFS (미정)](https://github.com/KWSStudy/Mongodb/wiki/GridFS)
-
-12/18
+- [배포와 관리 (박민규)](https://github.com/KWSStudy/Mongodb/wiki/배포와 관리)
+- [GridFS (박민규)](https://github.com/KWSStudy/Mongodb/wiki/GridFS)
 - [번외 레디스 (이지훈)](https://github.com/KWSStudy/Mongodb/wiki/레디스)
