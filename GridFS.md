@@ -105,3 +105,4 @@ downloadGridFs.downloadToStream(fid, new FileOutputStream(new File("d:/mongo.JPG
 ```
 -------------------------
 - [샘플소스 전체 보기](https://github.com/KWSStudy/Mongodb/blob/master/src/main/java/com/mongoDb/MongoConnector.java)
+- [이진 데이터](https://ko.m.wikipedia.org/wiki/이진_파일)
