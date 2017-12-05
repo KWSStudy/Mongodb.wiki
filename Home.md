@@ -1,4 +1,4 @@
-#몽고디비 인 액션 Study
+# 몽고디비 인 액션 Study
 -----------------------------------------------------
  - 스터디 기간 : 2016/11/20 ~ 12/11
  - 스터디 장소 : 서울대 입구역 AZ Story
@@ -12,18 +12,18 @@
 ## 스터디 진행
 ----------------------------------------------------
 11/20 
-- [도큐먼트 지향 데이터 (이지훈)](https://github.com/KWSStudy/Mongodb/wiki/도큐먼트 지향 데이터)
-- [쿼리와 집계 (박민규)](https://github.com/KWSStudy/Mongodb/wiki/쿼리와 집계)
+- [도큐먼트 지향 데이터 (이지훈)](https://github.com/KWSStudy/Mongodb/wiki/도큐먼트%20지향%20데이터)
+- [쿼리와 집계 (박민규)](https://github.com/KWSStudy/Mongodb/wiki/쿼리와%20집계)
 
 11/27
-- [업데이트, 원자적 연산, 삭제 (신민수)](https://github.com/KWSStudy/Mongodb/wiki/업데이트, 원자적 연산, 삭제)
-- [인덱싱과 쿼리 최적화 (이돈일)](https://github.com/KWSStudy/Mongodb/wiki/인덱싱과 쿼리 최적화)
+- [업데이트, 원자적 연산, 삭제 (신민수)](https://github.com/KWSStudy/Mongodb/wiki/업데이트,%20원자적%20연산,%20삭제)
+- [인덱싱과 쿼리 최적화 (이돈일)](https://github.com/KWSStudy/Mongodb/wiki/인덱싱과%20쿼리%20최적화)
 
 12/04
 - [복제 (노휘겸)](https://github.com/KWSStudy/Mongodb/wiki/복제)
 - [샤딩(이지훈)](https://github.com/KWSStudy/Mongodb/wiki/샤딩)
 
 12/11
-- [배포와 관리 (박민규)](https://github.com/KWSStudy/Mongodb/wiki/배포와 관리)
+- [배포와 관리 (박민규)](https://github.com/KWSStudy/Mongodb/wiki/배포와%20관리)
 - [GridFS (박민규)](https://github.com/KWSStudy/Mongodb/wiki/GridFS)
 - [번외 레디스 (이지훈)](https://github.com/KWSStudy/Mongodb/wiki/레디스)
